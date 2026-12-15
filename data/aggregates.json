@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-14T10:48:43.852156+00:00",
-  "jpy_to_cny": 0.041415,
+  "generated_at": "2026-12-15T08:01:12.482143+00:00",
+  "jpy_to_cny": 0.041416,
   "products": {
     "chanel_25_small_black": {
       "name": "Chanel 25 Small 黑色小牛皮",
-      "lowest_cny": 36238,
-      "median_cny": 36238,
+      "lowest_cny": 36239,
+      "median_cny": 36239,
       "official_cny": 49000,
-      "diff_vs_official": -12762,
+      "diff_vs_official": -12761,
       "target_hit": true,
       "observations_24h": 0,
       "source_breakdown": {
