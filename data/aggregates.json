@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-28T21:11:31.183916+00:00",
-  "jpy_to_cny": 0.041272,
+  "generated_at": "2026-12-29T03:44:28.693193+00:00",
+  "jpy_to_cny": 0.041154,
   "products": {
     "chanel_25_small_black": {
       "name": "Chanel 25 Small 黑色小牛皮",
-      "lowest_cny": 36113,
-      "median_cny": 36113,
+      "lowest_cny": 36010,
+      "median_cny": 36010,
       "official_cny": 49000,
-      "diff_vs_official": -12887,
+      "diff_vs_official": -12990,
       "target_hit": true,
       "observations_24h": 0,
       "source_breakdown": {
@@ -26,10 +26,10 @@
     },
     "lv_neverfull_mm_damier_ebene": {
       "name": "LV Neverfull MM Damier Ebene",
-      "lowest_cny": 14982,
-      "median_cny": 14982,
+      "lowest_cny": 14939,
+      "median_cny": 14939,
       "official_cny": 19500,
-      "diff_vs_official": -4518,
+      "diff_vs_official": -4561,
       "target_hit": true,
       "observations_24h": 0,
       "source_breakdown": {
